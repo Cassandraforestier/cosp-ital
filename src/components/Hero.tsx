@@ -72,7 +72,7 @@ const Hero = () => {
             href="https://www.helloasso.com/associations/cosp-ital/formulaires/2"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex items-center gap-2 text-primary font-bold underline underline-offset-4"
+            className="mt-6 inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full font-bold text-lg hover:bg-primary/90 transition-all hover:scale-105 shadow-soft hover:shadow-glow"
           >
             <Heart className="w-5 h-5" /> Soutenir Cosp'ital : faire un don
           </a>
