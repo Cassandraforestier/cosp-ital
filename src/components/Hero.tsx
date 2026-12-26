@@ -1,9 +1,10 @@
+import { Link } from "react-router-dom";
 import { Heart, Sparkles, Star } from "lucide-react";
 import logo from "@/assets/logo-cospital.png";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-hero pt-20">
+    <section className="relative min-h-[calc(100svh-5rem)] flex items-center justify-center overflow-hidden bg-gradient-hero py-12">
       {/* Decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none mt-8">
         <div className="absolute top-20 left-10 text-primary/20 animate-float">
@@ -51,21 +52,30 @@ const Hero = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4">
-            <a
-              href="#join"
+            <Link
+              to="/nous-rejoindre"
               className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full font-bold text-lg hover:bg-primary/90 transition-all hover:scale-105 shadow-soft hover:shadow-glow"
             >
               <Heart className="w-5 h-5" />
               Rejoindre l'aventure
-            </a>
-            <a
-              href="#about"
+            </Link>
+            <Link
+              to="/mission"
               className="inline-flex items-center justify-center gap-2 bg-secondary text-secondary-foreground px-8 py-4 rounded-full font-bold text-lg hover:bg-secondary/90 transition-all hover:scale-105"
             >
               <Sparkles className="w-5 h-5" />
               Découvrir notre mission
-            </a>
+            </Link>
           </div>
+
+          <a
+            href="https://www.helloasso.com/associations/cosp-ital/formulaires/2"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex items-center gap-2 text-primary font-bold underline underline-offset-4"
+          >
+            <Heart className="w-5 h-5" /> Soutenir Cosp'ital : faire un don
+          </a>
 
           {/* Location badge */}
           <div className="mt-12 inline-flex items-center gap-2 bg-card px-6 py-3 rounded-full border border-border shadow-card">

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Building2, Award, ExternalLink } from "lucide-react";
 
 const Partners = () => {
@@ -65,12 +66,12 @@ const Partners = () => {
               Hôpitaux, associations, entreprises... Nous sommes toujours ouverts 
               à de nouvelles collaborations pour étendre notre action.
             </p>
-            <a
-              href="#contact"
+            <Link
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full font-bold text-lg hover:bg-primary/90 transition-all hover:scale-105 shadow-soft"
             >
               Contactez-nous
-            </a>
+            </Link>
           </div>
         </div>
       </div>

@@ -1,94 +1,66 @@
 import { useState } from "react";
-import { Menu, X, Instagram } from "lucide-react";
+import { Link, NavLink } from "react-router-dom";
+import { Menu, X, Heart } from "lucide-react";
 import logo from "@/assets/logo-cospital.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
   const navLinks = [
-    { href: "#about", label: "À propos" },
-    { href: "#mission", label: "Notre mission" },
-    { href: "#gallery", label: "Galerie" },
-    { href: "#partners", label: "Partenaires" },
-    { href: "#join", label: "Nous rejoindre" },
-    { href: "#contact", label: "Contact" },
+    { to: "/", label: "Accueil" },
+    { to: "/a-propos", label: "À propos" },
+    { to: "/mission", label: "Notre mission" },
+    { to: "/galerie", label: "Galerie" },
+    { to: "/partenaires", label: "Partenaires" },
+    { to: "/nous-rejoindre", label: "Nous rejoindre" },
+    { to: "/contact", label: "Contact" },
   ];
-
+  const donation = (
+    <a
+      href="https://www.helloasso.com/associations/cosp-ital/formulaires/2"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-4 py-2 rounded-full font-bold hover:bg-primary/90 transition-colors shadow-soft whitespace-nowrap"
+    >
+      <Heart className="w-4 h-4" /> Faire un don
+    </a>
+  );
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-card/90 backdrop-blur-md border-b border-border">
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo */}
-          <a href="#" className="flex items-center gap-2 group">
-            <img
-              src={logo}
-              alt="Cosp'ital Logo"
-              className="h-12 md:h-16 w-auto transition-transform group-hover:scale-105"
-            />
-          </a>
-
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-6">
+        <div className="flex items-center justify-between h-16 md:h-20 gap-4">
+          <Link to="/" onClick={() => setIsMenuOpen(false)} className="flex-shrink-0">
+            <img src={logo} alt="Cosp'ital Logo" className="h-12 md:h-16 w-auto" />
+          </Link>
+          <nav aria-label="Navigation principale" className="hidden xl:flex items-center gap-5">
             {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="text-foreground/80 hover:text-primary font-semibold transition-colors duration-200 text-sm lg:text-base"
-              >
+              <NavLink key={link.to} to={link.to} end={link.to === "/"}
+                className={({ isActive }) => `font-semibold transition-colors text-sm hover:text-primary ${isActive ? "text-primary" : "text-foreground/80"}`}>
                 {link.label}
-              </a>
+              </NavLink>
             ))}
-            <a
-              href="https://www.instagram.com/cospital/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 bg-primary text-primary-foreground px-4 py-2 rounded-full font-bold hover:bg-primary/90 transition-all hover:scale-105 shadow-soft"
-            >
-              <Instagram className="w-4 h-4" />
-              <span className="hidden lg:inline">Suivez-nous</span>
-            </a>
+            {donation}
           </nav>
-
-          {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 text-foreground hover:text-primary transition-colors"
-            aria-label="Toggle menu"
-          >
-            {isMenuOpen ? (
-              <X className="w-6 h-6" />
-            ) : (
-              <Menu className="w-6 h-6" />
-            )}
-          </button>
+          <div className="flex xl:hidden items-center gap-3">
+            {donation}
+            <button onClick={() => setIsMenuOpen(!isMenuOpen)}
+              className="p-2 text-foreground hover:text-primary"
+              aria-label={isMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+              aria-expanded={isMenuOpen} aria-controls="mobile-navigation">
+              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </div>
-
-      {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="md:hidden bg-card border-b border-border animate-fade-in">
-          <nav className="container mx-auto px-4 py-4 flex flex-col gap-3">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={() => setIsMenuOpen(false)}
-                className="text-foreground/80 hover:text-primary font-semibold transition-colors py-2 text-lg"
-              >
-                {link.label}
-              </a>
-            ))}
-            <a
-              href="https://www.instagram.com/association_cospital/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 bg-primary text-primary-foreground px-4 py-3 rounded-full font-bold hover:bg-primary/90 transition-all mt-2"
-            >
-              <Instagram className="w-5 h-5" />
-              Suivez-nous sur Instagram
-            </a>
-          </nav>
-        </div>
+        <nav id="mobile-navigation" aria-label="Navigation mobile"
+          className="xl:hidden bg-card border-b border-border px-6 py-4 flex flex-col gap-1 max-h-[calc(100svh-5rem)] overflow-y-auto">
+          {navLinks.map((link) => (
+            <NavLink key={link.to} to={link.to} end={link.to === "/"} onClick={() => setIsMenuOpen(false)}
+              className={({ isActive }) => `font-semibold py-2 text-lg ${isActive ? "text-primary" : "text-foreground/80"}`}>
+              {link.label}
+            </NavLink>
+          ))}
+        </nav>
       )}
     </header>
   );

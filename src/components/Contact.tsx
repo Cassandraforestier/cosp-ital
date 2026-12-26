@@ -112,9 +112,15 @@ const Contact = () => {
                 <p className="text-muted-foreground mb-4">
                   Reconnue d'intérêt général
                 </p>
-                <p className="text-muted-foreground text-sm">
+                <p className="text-muted-foreground text-sm mb-4">
                   Président : Julien Faure
                 </p>
+                <p className="text-foreground font-semibold mb-4">RNA : W061017251</p>
+                <h4 className="font-bold text-foreground mb-2">Siège social</h4>
+                <address className="text-muted-foreground not-italic leading-relaxed">
+                  Résidence Le Liszt, Bâtiment B1, Escalier 1,<br />
+                  37 Avenue du Châtaignier, 06600 Antibes
+                </address>
               </div>
             </div>
           </div>
