@@ -11,6 +11,7 @@
     /* Cards with soft white */
     --card: 40 40% 99%;
     --card-foreground: 25 30% 20%;
+    --footer-background: 193 55% 91%;
 
     --popover: 40 40% 99%;
     --popover-foreground: 25 30% 20%;
@@ -68,6 +69,7 @@
 
     --card: 25 20% 14%;
     --card-foreground: 40 30% 95%;
+    --footer-background: 193 25% 17%;
 
     --popover: 25 20% 14%;
     --popover-foreground: 40 30% 95%;

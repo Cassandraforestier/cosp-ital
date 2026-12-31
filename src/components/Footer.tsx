@@ -4,7 +4,7 @@ import logo from "@/assets/logo-cospital.png";
 
 const Footer = () => {
   return (
-    <footer className="relative overflow-hidden bg-background border-t border-border">
+    <footer className="relative overflow-hidden bg-footer-background border-t border-secondary/40">
       <div aria-hidden="true" className="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-primary/5 blur-3xl pointer-events-none" />
       <div aria-hidden="true" className="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-secondary/10 blur-3xl pointer-events-none" />
       <div className="container relative mx-auto px-5 md:px-8">
