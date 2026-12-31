@@ -40,10 +40,10 @@ const Mission = () => {
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl text-foreground mb-6">
               Notre <span className="text-secondary">mission</span>
             </h2>
-            {/* <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Apporter de la magie et du réconfort aux enfants hospitalisés 
-              à travers la passion du cosplay et de l'univers geek.
-            </p> */}
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Apporter de la magie et du réconfort aux enfants hospitalisés dans les
+              Alpes-Maritimes et à Valence, dans la Drôme, à travers notre passion du cosplay.
+            </p>
           </div>
 
           {/* Mission cards */}

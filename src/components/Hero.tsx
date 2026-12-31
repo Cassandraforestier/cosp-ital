@@ -47,7 +47,7 @@ const Hero = () => {
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-8 leading-relaxed">
             Nous sommes une association de cosplayers passionnés qui apportons de la 
             <strong className="text-foreground"> joie et de la magie</strong> aux enfants 
-            dans les hôpitaux des Alpes-Maritimes.
+            dans les hôpitaux des Alpes-Maritimes et de la Drôme, à Valence.
           </p>
 
           {/* CTA Buttons */}
@@ -81,7 +81,7 @@ const Hero = () => {
           <div className="mt-12 inline-flex items-center gap-2 bg-card px-6 py-3 rounded-full border border-border shadow-card">
             <span className="text-2xl">📍</span>
             <span className="text-muted-foreground font-semibold">
-              Alpes-Maritimes, France
+              Alpes-Maritimes & Valence (Drôme), France
             </span>
           </div>
         </div>

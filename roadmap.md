@@ -1,4 +1,6 @@
 # Travail en cours
-- [x] Répartir les rubriques sur des pages distinctes et adapter tous les liens.
-- [x] Afficher le RNA, le siège social et le lien direct de don.
-- [x] Vérifier la navigation sur ordinateur et mobile.
+- [x] Ajouter le réglage Vercel pour l’accès direct aux pages.
+- [x] Ajouter les actualités sur l’accueil et la première visite au CH de Valence le 19 décembre 2026.
+- [x] Étendre les textes de la zone d’intervention à Valence (Drôme).
+- [x] Vérifier les pages et les actualités sur ordinateur et mobile.
+- [ ] Mettre en ligne la correction sur Vercel puis vérifier le domaine (attend le déploiement par le propriétaire).

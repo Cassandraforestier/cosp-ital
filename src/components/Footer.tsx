@@ -62,7 +62,7 @@ const Footer = () => {
                   className="w-4 h-4 text-primary inline"
                   fill="currentColor"
                 />{" "}
-                dans les Alpes-Maritimes
+                dans les Alpes-Maritimes et à Valence
               </p>
             </div>
           </div>

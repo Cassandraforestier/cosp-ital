@@ -96,7 +96,7 @@ const Contact = () => {
                     Localisation
                   </h3>
                   <p className="text-muted-foreground">
-                    Alpes-Maritimes, France
+                    Alpes-Maritimes et Valence (Drôme), France
                   </p>
                 </div>
               </div>
